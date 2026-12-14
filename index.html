@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nitin Kumar | AI/ML Researcher</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nitin Kumar: MCA student in AI & Machine Learning working on computer vision, explainable AI and edge AI for agriculture and healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9f8;--surface:#fff;--text:#1b2421;--muted:#5d6a65;--line:#dfe6e2;--accent:#1c6b4a;--accent-soft:#e3f1ea;--on-accent:#fff}
+:root[data-theme="dark"]{--bg:#0f1513;--surface:#161e1b;--text:#e7eeea;--muted:#9aa9a2;--line:#26322d;--accent:#5fcf9c;--accent-soft:#17302a;--on-accent:#0c1a14}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font:700 19px "Source Serif 4",serif;color:var(--text);text-decoration:none}
+nav{display:flex;gap:22px;align-items:center}
+nav a{color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500}
+nav a:hover{color:var(--accent)}
+#toggle{background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;width:34px;height:34px;cursor:pointer;font-size:16px}
+.hero{display:grid;grid-template-columns:1fr 270px;gap:56px;align-items:center;padding:72px 0 56px}
+.kicker{color:var(--accent);font-weight:600;font-size:15px;margin:0 0 10px}
+h1{font:700 clamp(40px,6vw,60px)/1.05 "Source Serif 4",serif;margin:0 0 20px;letter-spacing:-.01em}
+.lead{font-size:18px;color:var(--muted);max-width:560px;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chips span{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:99px;font-size:13.5px;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:9px 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-decoration:none;font-weight:600;font-size:14.5px}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.btn.main:hover{color:var(--on-accent);opacity:.9}
+.photo{width:270px;height:320px;border-radius:14px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:700 72px "Source Serif 4",serif;overflow:hidden;border:1px solid var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font:700 28px "Source Serif 4",serif;margin:0 0 28px}
+h3{font-size:13.5px;font-weight:700;color:var(--muted);margin:34px 0 14px}
+.entry{display:grid;grid-template-columns:130px 1fr;gap:20px;margin-bottom:24px}
+.when{color:var(--muted);font-size:14.5px;padding-top:2px}
+.entry b{display:block;font-weight:600;font-size:16.5px}
+.entry .sub{color:var(--muted);font-size:15px;display:block}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:1px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);text-decoration:none;margin-top:6px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h4{margin:0 0 4px;font:700 19px/1.3 "Source Serif 4",serif}
+.card .sub{color:var(--muted);font-size:14.5px;display:block;margin-bottom:10px}
+.card ul{padding-left:18px;margin:0 0 14px;font-size:15px}
+.card li{margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+dl{margin:0}dt{font-weight:600;margin-top:12px}dd{margin:0;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+@media(max-width:800px){
+nav a{display:none}
+.hero{grid-template-columns:1fr;gap:32px;padding-top:40px}
+.photo{width:180px;height:210px;order:-1;font-size:52px}
+.entry{grid-template-columns:1fr;gap:2px}
+.cards,.two{grid-template-columns:1fr;gap:24px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">Nitin Kumar</a>
+  <nav>
+    <a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#more">Honors &amp; Skills</a>
+    <button id="toggle" aria-label="Switch light or dark theme" title="Switch theme">&#9680;</button>
+  </nav>
+</div></header>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <p class="kicker">MCA, AI &amp; Machine Learning &middot; Lovely Professional University</p>
+      <h1>Nitin Kumar</h1>
+      <p class="lead">I build explainable computer vision and edge AI systems for agriculture and healthcare, so that people can see why a model made its decision, not just what it predicted.</p>
+      <div class="chips"><span>Computer Vision</span><span>Explainable AI</span><span>Edge AI &amp; AIoT</span><span>AI for Agriculture &amp; Healthcare</span></div>
+      <div class="links">
+        <a class="btn main" href="Nitin_Kumar_CV.pdf">Download CV</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=vGR9mfIAAAAJ&hl=en">Google Scholar</a>
+        <a class="btn" href="https://github.com/nitink-22">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/nitin-kumar-297349384">LinkedIn</a>
+        <a class="btn" href="https://orcid.org/0009-0007-3661-859X">ORCID</a>
+        <a class="btn" href="mailto:nitinkumar.dhiman04@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="photo" id="photo">NK</div>
+  </div>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <h3>Preprints</h3>
+    <div class="entry"><div class="when">Nov 2026</div><div><b>Beyond Accuracy Rankings: Cross-Dataset Stability and Computational Cost in Plant Disease Classification</b><span class="sub"><u>Nitin Kumar</u>, Sonu Dua</span><span class="sub">Research Square (Preprint)</span><a class="pill" href="https://doi.org/10.21203/rs.3.rs-11675885/v1">DOI</a></div></div>
+    <div class="entry"><div class="when">Oct 2026</div><div><b>From Rice to Dairy Cattle: A Cross-Kingdom Machine Learning Framework for Identifying Conserved Molecular Biomarkers of Thermal Stress</b><span class="sub"><u>Nitin Kumar</u>, Devender Kumar</span><span class="sub">Research Square (Preprint)</span><a class="pill" href="https://doi.org/10.21203/rs.3.rs-11288680/v1">DOI</a></div></div>
+    <h3>Conference</h3>
+    <div class="entry"><div class="when">Dec 2026</div><div><b>Data Governance for Viksit Bharat: A Smallholder-Centred Framework for Trustworthy Agricultural AI in India</b><span class="sub"><u>Nitin Kumar</u>, Priya, N. Dhar, A. Sharma, S. Dua, A. Kaur</span><span class="sub">AICTE-Sponsored International Conference 2026, Viksit Bharat Series, Asian Business School, Noida. Presented; abstract in proceedings (Paper ID ICABS2026_95)</span></div></div>
+    <h3>Book chapters (in preparation)</h3>
+    <div class="entry"><div class="when">2026</div><div><b>Entrepreneurship in the AI-Digital Era: Concepts, Evolution and Emerging Paradigms</b><span class="sub">Sonu Dua, <u>Nitin Kumar</u>, P. Kaur, Sakshi Dua</span><span class="sub">In <i>Smart Entrepreneurship in the AI Digital Era</i>, Shoram Editorial Services</span></div></div>
+    <div class="entry"><div class="when">2026</div><div><b>The Insight Advantage: Using Big Data to Decide Better</b><span class="sub">Sonu Dua, <u>Nitin Kumar</u>, P. Kaur, Sakshi Dua</span><span class="sub">In <i>Smart Entrepreneurship in the AI Digital Era</i>, Shoram Editorial Services</span></div></div>
+  </section>
+
+  <section id="patents">
+    <h2>Patent applications</h2>
+    <p style="color:var(--muted);margin-top:-14px">Filed with the Indian Patent Office (applicant: Lovely Professional University). None granted.</p>
+    <div class="entry"><div class="when">Nov 2026</div><div><b>System for Identifying Cross Kingdom Heat Stress Biomarkers in <i>Oryza sativa</i> and <i>Bos taurus</i></b><span class="sub">N. Kumar, D. Kumar &middot; Application No. 202611128384</span></div></div>
+    <div class="entry"><div class="when">Nov 2026</div><div><b>System and Edge-Device for Interactive, Explainable Artificial Intelligence in Agriculture</b><span class="sub">N. Kumar, N. Dhar, Priya, A. Chopra, S. Kaur, A. Kaur &middot; Application No. 202611128517</span></div></div>
+    <div class="entry"><div class="when">Sept 2026</div><div><b>Blockchain-Enabled Provenance Tracking System for Medicinal Plants utilizing Computer Vision Leaf-Fingerprinting</b><span class="sub">N. Kumar, S. Sood &middot; Application No. 202611109107</span></div></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h4>Plant Doctor AI</h4>
+        <span class="sub">Capstone CAP679 &middot; Aug&ndash;Dec 2026 &middot; Advisor: Ms. Amninder Kaur</span>
+        <ul>
+          <li>Fine-tuned ResNet-50 (PyTorch) on 38 disease and healthy classes across 14 crop species: 96.33% accuracy and 0.962 macro F1 on a held-out split of 14,059 images (20% of a 70,295-image augmented dataset).</li>
+          <li>Compared ResNet-50, EfficientNet-B0 and MobileNetV2 on accuracy, batch-1 latency and parameter count (96.33%, 95.42%, 94.26%; 23.59M, 4.06M, 2.27M parameters), motivated by edge deployment.</li>
+          <li>Integrated Grad-CAM to visualise the image regions behind each prediction; deployed as a Streamlit app with image upload, camera capture and top-3 predictions.</li>
+        </ul>
+        <a class="pill" href="https://nitink-22-plant-doctor-ai-app-brvouq.streamlit.app">Live demo</a> <a class="pill" href="https://github.com/nitink-22/Plant_Doctor_AI">Code</a>
+      </div>
+      <div class="card">
+        <h4>Cross-Kingdom Heat Stress Biomarkers</h4>
+        <span class="sub">Capstone CAP599 &middot; Jan&ndash;Apr 2026 &middot; Advisor: Dr. Devender Kumar</span>
+        <ul>
+          <li>Built a Random Forest pipeline (500 trees, variance-threshold filtering, out-of-bag scoring) to rank genes from high-dimensional, low-sample (p&gt;&gt;n) RNA-Seq data of rice (GSE153030) and cattle (GSE289946).</li>
+          <li>Ranked genes by mean decrease in Gini importance and intersected the top genes across species via ortholog mapping. The overlap included heat-shock-related genes (HSP70, HSP90, HSF1), consistent with known thermal-stress biology.</li>
+          <li>Identified kingdom-specific top-ranked candidates (B6750 in rice, ENSBTAG00000027477 in cattle) as hypotheses for further study. No experimental validation was performed.</li>
+        </ul>
+        <a class="pill" href="https://nitink-22-crosskingdom-biomarker-ai-dashboard-rxl89w.streamlit.app">Live demo</a> <a class="pill" href="https://github.com/nitink-22/CrossKingdom_Biomarker_AI">Code</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry"><div class="when">2025 &ndash; Present</div><div><b>Master of Computer Applications, AI &amp; Machine Learning</b><span class="sub">Lovely Professional University, Phagwara, Punjab &middot; CGPA 8.56 / 10</span></div></div>
+    <div class="entry"><div class="when">2022 &ndash; 2025</div><div><b>B.Sc., Physics, Chemistry, Mathematics</b><span class="sub">Govt. Degree College, Amb, Una (Himachal Pradesh University) &middot; CGPA 7.3 / 10</span></div></div>
+    <h3>Training</h3>
+    <div class="entry"><div class="when">Jun &ndash; Jul 2026</div><div><b>IBM Applied Data Science Specialization</b><span class="sub">IBM Skills Network &middot; Applied Data Science Level 2, Data Analysis, Data Visualization</span><a class="pill" href="https://drive.google.com/drive/folders/1Q60t0FUTpe5vi8JWvRqTQHI-swbb-b13?usp=sharing">Credentials</a></div></div>
+    <div class="entry"><div class="when">Feb &ndash; Mar 2026</div><div><b>IBM PBEL 2.0, Virtual AI Trainee</b><span class="sub">Data handling and statistical analysis with Python and NumPy. Built a baseline Sequential CNN (TensorFlow/Keras) on the Kaggle LC25000 lung histopathology dataset with RGB normalization: 90.8% test accuracy across three diagnostic categories</span></div></div>
+    <h3>Certificates</h3>
+    <div class="entry"><div class="when">May 2026</div><div><b>Prompt Engineering for Everyone</b><span class="sub">IBM Cognitive Classes</span><a class="pill" href="https://drive.google.com/file/d/16vv6R7K8FsZHmATVBuccNhp-UA3rPzN9/view?usp=drive_link">Certificate</a></div></div>
+    <div class="entry"><div class="when">May 2026</div><div><b>Data Analyst: Career Preparation</b><span class="sub">IBM Cognitive Classes</span><a class="pill" href="https://drive.google.com/file/d/1_Pwd6u4EBtkv9nyJT7YSZIkmerGgzcYr/view?usp=drive_link">Certificate</a></div></div>
+    <div class="entry"><div class="when">Apr 2026</div><div><b>SQL and Relational Databases 101</b><span class="sub">IBM Cognitive Classes</span><a class="pill" href="https://drive.google.com/file/d/1y6F7AGNtpGjgk3AQ5XRShYiKUkc4yOaC/view?usp=drive_link">Certificate</a></div></div>
+    <div class="entry"><div class="when">Apr 2026</div><div><b>Python for Data Science</b><span class="sub">IBM Cognitive Classes</span><a class="pill" href="https://drive.google.com/file/d/1s5jDFzeby2ZdAbMJh-xcuEvQWvVx35eQ/view?usp=drive_link">Certificate</a></div></div>
+    <div class="entry"><div class="when">Mar 2026</div><div><b>Digital Application Fundamentals (STEM)</b><span class="sub">NASSCOM FutureSkills Prime</span><a class="pill" href="https://drive.google.com/file/d/1al-4pCyN5TRqrvfQ5KnfO1MeYNUNq1bx/view?usp=drive_link">Certificate</a></div></div>
+    <div class="entry"><div class="when">Oct 2025</div><div><b>24-Hour Hackathon Participant</b><span class="sub">Lovely Professional University</span><a class="pill" href="https://drive.google.com/file/d/1I2MmsKPmuoeZpZN3Noz8uJw-EhMhhsx7/view?usp=drive_link">Certificate</a></div></div>
+  </section>
+
+  <section id="more">
+    <div class="two">
+      <div>
+        <h2>Honors</h2>
+        <dl>
+          <dt>Departmental Academic Excellence (Physics)</dt><dd>Govt. Degree College, Amb. 1st rank in the final year (2025) and 2nd rank in the penultimate year (2024) for outstanding quantitative performance</dd>
+          <dt>PM-YASASVI Scholarship</dt><dd>Government of India, 2022 &ndash; 2025. National merit-cum-means scholarship to support undergraduate studies, awarded on academic performance and socio-economic criteria</dd>
+        </dl>
+      </div>
+      <div>
+        <h2>Skills</h2>
+        <dl>
+          <dt>Programming</dt><dd>Python, SQL, HiveQL, C++ (basic)</dd>
+          <dt>ML &amp; deep learning</dt><dd>PyTorch, TensorFlow, Keras, Scikit-Learn</dd>
+          <dt>Data analysis &amp; visualization</dt><dd>Pandas, NumPy, Matplotlib, Seaborn, IBM Cognos, MS Excel</dd><dt>Databases &amp; platforms</dt><dd>MySQL, GitHub, Jupyter Notebook, LaTeX</dd>
+          <dt>Embedded</dt><dd>Arduino Uno, ESP32 (basic)</dd><dt>Languages</dt><dd>Hindi (native), English (professional working proficiency)</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">&copy; 2026 Nitin Kumar &middot; Last updated Dec 2026</div></footer>
+
+<script>
+var CONFIG = { photo: "" }; // e.g. "photo.jpg" (file next to index.html). Empty shows your initials.
+(function(){
+  if (CONFIG.photo) {
+    var i = document.createElement("img"); i.src = CONFIG.photo; i.alt = "Nitin Kumar";
+    var p = document.getElementById("photo"); p.textContent = ""; p.appendChild(i);
+  }
+  var root = document.documentElement, saved = null;
+  try { saved = localStorage.getItem("theme"); } catch(e) {}
+  root.setAttribute("data-theme", saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  document.getElementById("toggle").addEventListener("click", function(){
+    var t = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", t);
+    try { localStorage.setItem("theme", t); } catch(e) {}
+  });
+})();
+</script>
+</body>
+</html>
